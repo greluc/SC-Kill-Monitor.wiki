@@ -1,0 +1,27 @@
+ Upon starting the application the StartView will be presented to you as shown in picture 1.
+ 
+![StartView](pictures/StartView.png)
+*StartView*
+
+# Configuring the application
+
+Before you can start a scan of a ``game.log`` file it is necessary to do the following configurations:
+
+- Enter a Star Citizen Player Handle.
+- Adjust the interval at which the game.log file is scanned according to your own requirements. The interval is entered in seconds.
+- If Star Citizen was not saved in the standard file explorer path, the paths for the individual channels must be adjusted in the SettingsView, reachable via Options -> Settings.
+
+![SettingsView](pictures/SettingsView.png)
+*SettingsView*
+
+# Scanning
+
+After adjusting the configuration, the scan of the game.log file can be started using the Start Kill Logging button.
+
+The selected file is now scanned for new entries at the set interval. During the first scan, all previous entries are displayed chronologically and then only new entries are added to the list.
+At the same time, the kill events found are also written to the bin/logs/sckillmonitor.log file so that they are still available after the application has been closed.
+
+![ScanView](pictures/ScanView.png)
+*ScanView*
+
+The scanning process can be stopped using the Stop Kill Logging button. The application then returns to the StartView with the setting options.
