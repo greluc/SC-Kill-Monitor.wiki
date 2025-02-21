@@ -1,4 +1,4 @@
-Welcome to the SC-Kill-Monitor wiki!
+Welcome to the SC-Kill-Monitor wiki.
 
 SC Kill Monitor is an application to search the Star Citizen game.log file for the person who killed you.
 
