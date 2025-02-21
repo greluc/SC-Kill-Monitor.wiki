@@ -1,4 +1,4 @@
- Upon starting the application the StartView will be presented to you as shown in picture 1.
+ Upon starting the application, the StartView will be presented to you as shown in the picture below.
  
 ![StartView](pictures/StartView.png)
 *StartView*
