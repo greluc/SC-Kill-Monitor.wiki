@@ -10,6 +10,7 @@ Before you can start a scan of a ``game.log`` file it is necessary to do the fol
 - Enter a Star Citizen Player Handle.
 - Adjust the interval at which the game.log file is scanned according to your own requirements. The interval is entered in seconds.
 - If Star Citizen was not saved in the standard file explorer path, the paths for the individual channels must be adjusted in the SettingsView, reachable via Options -> Settings.
+- The path to a custom log file is meant to be used when you do not want to scan a file live during a play session but want to scan a saved log file in a different place.
 
 ![SettingsView](pictures/SettingsView.png)
 *Picture 2 - SettingsView*
