@@ -1,7 +1,7 @@
  Upon starting the application, the StartView will be presented to you as shown in the picture below.
  
 ![StartView](pictures/StartView.png)
-*StartView*
+*Picture 1 - StartView*
 
 # Configuring the application
 
@@ -12,7 +12,7 @@ Before you can start a scan of a ``game.log`` file it is necessary to do the fol
 - If Star Citizen was not saved in the standard file explorer path, the paths for the individual channels must be adjusted in the SettingsView, reachable via Options -> Settings.
 
 ![SettingsView](pictures/SettingsView.png)
-*SettingsView*
+*Picture 2 - SettingsView*
 
 # Scanning
 
@@ -22,6 +22,6 @@ The selected file is now scanned for new entries at the set interval. During the
 At the same time, the kill events found are also written to the bin/logs/sckillmonitor.log file so that they are still available after the application has been closed.
 
 ![ScanView](pictures/ScanView.png)
-*ScanView*
+*Picture 3 - ScanView*
 
 The scanning process can be stopped using the Stop Kill Logging button. The application then returns to the StartView with the setting options.
