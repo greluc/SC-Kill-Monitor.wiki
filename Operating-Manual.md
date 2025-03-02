@@ -28,3 +28,7 @@ At the same time, the kill events found are also written to the bin/logs/kill-ev
 With the ``Show All Events`` checkbox you can select whether you only want to see events in which other players have committed the kill (unchecked) or every kill event (checked) including suicides, crashes and the like.
 
 The scanning process can be stopped using the red Stop Kill Logging button. The application then returns to the StartView.
+
+# Killer Mode
+
+By activating the CheckBox ``Killer mode`` in the settings (see picture 2) the application will show you the kills you made additional to your deaths.
