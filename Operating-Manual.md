@@ -31,4 +31,4 @@ The scanning process can be stopped using the red Stop Kill Logging button. The 
 
 # Killer Mode
 
-By activating the CheckBox ``Killer mode`` in the settings (see picture 2) the application will show you the kills you made additional to your deaths.
+By activating the CheckBox ``Killer Mode`` in the settings (see picture 2) the application will show you the kills you made additional to your deaths.
